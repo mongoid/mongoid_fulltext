@@ -1,5 +1,6 @@
 ### 0.9.1 (Next)
 
+* [#67](https://github.com/mongoid/mongoid_fulltext/pull/67): Add `fulltext_search_with_highlights` with complete highlighted fields, bold default markup and custom rendering blocks without positional index storage, honoring chained criteria and `max_results` like `fulltext_search` - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 0.9.0 (2026/11/24)

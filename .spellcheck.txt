@@ -3,6 +3,7 @@ aaaa
 AaronH
 aaw
 abc
+abcat
 abcd
 abcde
 abcdef
@@ -27,6 +28,7 @@ baz
 bcd
 Bundler
 caf
+Café
 CAFÉ
 cd
 cde
@@ -75,6 +77,8 @@ Gemfile
 gemspec
 ghi
 Gogh
+grapheme
+graphemes
 hij
 hijklmn
 Hirst
@@ -95,6 +99,7 @@ localhost
 lookups
 lowercasing
 lOWERED
+lt
 mao
 Maox
 md
@@ -128,6 +133,7 @@ ODM
 oo
 Oppenheim
 ORM
+ost
 pABLO
 pablo
 PabloWarhol
@@ -145,6 +151,7 @@ Readme
 reindex
 reindexed
 reindexing
+renderer
 rgb
 roykolak
 RSpec
@@ -169,6 +176,7 @@ unconfigured
 unescape
 unscoped
 untagged
+untrusted
 UTF
 vangogh
 vince

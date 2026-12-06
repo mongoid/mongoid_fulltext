@@ -43,6 +43,7 @@ Metrics/AbcSize:
   Exclude:
     - 'lib/mongoid/full_text_search.rb'
     - 'lib/mongoid/full_text_search/field_scores.rb'
+    - 'lib/mongoid/full_text_search/highlighter.rb'
     - 'lib/mongoid/full_text_search/index_definition.rb'
     - 'lib/mongoid/full_text_search/ngrams.rb'
 
@@ -55,12 +56,14 @@ Metrics/BlockLength:
     - 'spec/mongoid/bulk_indexing_spec.rb'
     - 'spec/mongoid/criteria_search_spec.rb'
     - 'spec/mongoid/full_text_search_spec.rb'
+    - 'spec/mongoid/highlighting_spec.rb'
     - 'spec/mongoid/localized_fields_spec.rb'
     - 'spec/mongoid/ngram_sampling_spec.rb'
     - 'spec/mongoid/non_latin_spec.rb'
     - 'spec/mongoid/weighted_fields_spec.rb'
     - 'spec/release/release_spec.rb'
     - 'spec/unit/field_scores_spec.rb'
+    - 'spec/unit/highlighter_spec.rb'
     - 'spec/unit/index_definition_spec.rb'
     - 'spec/unit/ngrams_spec.rb'
 
@@ -69,6 +72,7 @@ Metrics/CyclomaticComplexity:
   Exclude:
     - 'lib/mongoid/full_text_search.rb'
     - 'lib/mongoid/full_text_search/field_scores.rb'
+    - 'lib/mongoid/full_text_search/highlighter.rb'
     - 'lib/mongoid/full_text_search/index_definition.rb'
     - 'lib/mongoid/full_text_search/ngrams.rb'
 
@@ -77,6 +81,7 @@ Metrics/MethodLength:
   Exclude:
     - 'lib/mongoid/full_text_search.rb'
     - 'lib/mongoid/full_text_search/field_scores.rb'
+    - 'lib/mongoid/full_text_search/highlighter.rb'
     - 'lib/mongoid/full_text_search/index_definition.rb'
     - 'lib/mongoid/full_text_search/ngrams.rb'
 
@@ -90,6 +95,7 @@ Metrics/PerceivedComplexity:
   Exclude:
     - 'lib/mongoid/full_text_search.rb'
     - 'lib/mongoid/full_text_search/field_scores.rb'
+    - 'lib/mongoid/full_text_search/highlighter.rb'
     - 'lib/mongoid/full_text_search/ngrams.rb'
 
 Naming/ConstantName:
