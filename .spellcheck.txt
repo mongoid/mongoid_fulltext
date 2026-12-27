@@ -52,6 +52,7 @@ damien
 dblock
 dbussink
 defg
+Dependabot
 Dimethyl
 downcase
 downcasing
@@ -153,6 +154,7 @@ rubocop
 RubyGems
 RussianArtwork
 Schmoe
+SHAs
 Shishkin
 shishkin
 simi

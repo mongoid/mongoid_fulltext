@@ -2,4 +2,4 @@ source 'https://rubygems.org'
 
 gem 'danger', '~> 9.6', '>= 9.6.2', require: false
 gem 'danger-changelog', '~> 0.10', require: false
-gem 'danger-pr-comment', '~> 0.3', require: false
+gem 'danger-pr-comment', '~> 0.4', require: false
